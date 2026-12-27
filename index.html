@@ -28,7 +28,7 @@ iframe{display:block;width:100%;height:100%;border:0;background:#f4f6fa}
 <div class="msg" id="setup"><b>ຍັງບໍ່ໄດ້ຕັ້ງ APP_URL</b><span>ແກ້ໄຟລ໌ index.html ແລ້ວໃສ່ URL ຂອງ Web App (ລົງທ້າຍດ້ວຍ /exec)</span></div>
 <script>
 // ວາງ URL ຂອງ Apps Script Web App ໄວ້ລະຫວ່າງເຄື່ອງໝາຍ ' '
-const APP_URL = '';
+const APP_URL = 'https://script.google.com/macros/s/AKfycbxT2xPpX-lOYE4d_CWkMVHKqDLe84390kAm2o2KgTTrPO-8KYLdK2CoHS6CuHkzt54MHg/exec';
 
 if (/^https:\/\/script\.google\.com\/.+\/exec$/.test(APP_URL)) document.getElementById('app').src = APP_URL;
 else document.getElementById('setup').classList.add('show');
