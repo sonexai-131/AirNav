@@ -1,33 +1,33 @@
 {
-  "id": "/AirNav-Equipment/",
-  "name": "Equipment and Tools Management System",
-  "short_name": "AIR NAV Equipment and Tools",
-  "description": "Equipment and Tools Management System - AIR NAV",
-  "lang": "lo",
-  "start_url": "/AirNav-Equipment/",
-  "scope": "/AirNav-Equipment/",
-  "display": "standalone",
-  "orientation": "any",
-  "background_color": "#f0f6ff",
-  "theme_color": "#1e3a8a",
-  "icons": [
-    {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
-  ]
+"id": "/AirNav/",
+"name": "Equipment and Tools Management System",
+"short_name": "AIR NAV Equipment and Tools",
+"description": "Equipment and Tools Management System - AIR NAV",
+"lang": "lo",
+"start_url": "/AirNav/",
+"scope": "/AirNav/",
+"display": "standalone",
+"orientation": "any",
+"background_color": "#f0f6ff",
+"theme_color": "#1e3a8a",
+"icons": [
+{
+"src": "icons/icon-192.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "icons/icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "icons/icon-maskable-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "maskable"
+}
+]
 }
